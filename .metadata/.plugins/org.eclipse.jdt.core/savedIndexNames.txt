@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1863681858.index
+524960211.index
+2434042547.index

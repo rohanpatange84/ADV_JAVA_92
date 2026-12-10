@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Green</title>
+</head>
+<body bgcolor="green">
+
+<h1>I am Green</h1>
+<br>
+
+<h1>
+	<a href="blue.html">BLUE</a>
+	</h1>
+
+
+</body>
+</html>

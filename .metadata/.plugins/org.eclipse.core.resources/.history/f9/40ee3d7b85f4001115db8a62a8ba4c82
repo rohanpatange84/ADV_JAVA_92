@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Red</title>
+</head>
+<body>
+
+<h1>I am Red</h1>
+<br>
+	<h1>
+	<a href="green.html">GREEN</a>
+	</h1>
+
+
+</body>
+</html>
