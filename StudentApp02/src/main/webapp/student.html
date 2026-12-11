@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student</title>
+</head>
+
+<style>
+
+#id,#name,#marks{
+  color: black;
+  font-size: 15px;
+  margin: 10px;
+}
+
+body{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    margin-left: 100px;
+    background-color:beige;
+}
+
+h1{
+    text-decoration: underline;
+}
+
+.div1{
+    background-color: bisque;
+    padding: 10PX; 
+}
+
+label{
+        font-weight: bold;
+}
+
+</style>
+
+<body>
+    <h1>Student Information</h1>
+    <form action="show" method="get">
+
+        <div class="div1">
+
+         <label for="id">Id:</label>
+            <input type="number" name="id" id="id" placeholder="Enter Id">
+        
+        <br>
+
+        <label for="name">Name: </label>
+            <input type="text" name="name" id="name" placeholder="Enter Name">
+        <br>
+
+        <label for="marks">Marks:</label>
+            <input type="number" name="marks" id="marks" placeholder="Enter Marks">
+        <br>
+
+        <label for="marks">Submit:</label>
+            <input style="background-color:greenyellow;" type="submit" name="ok" id="marks">
+        <br>
+
+        </div>
+
+        
+        
+
+        
+
+    </form>
+</body>
+</html>
