@@ -21,6 +21,7 @@ public class StudentShowServlet extends HttpServlet{
 		String name = req.getParameter("name");
 		String marks = req.getParameter("marks");
 		
+		
 		out.print("<h1>"+id+"</h1>");
 		out.print("<h1>"+name+"</h1>");
 		out.print("<h1>"+marks+"</h1>");
