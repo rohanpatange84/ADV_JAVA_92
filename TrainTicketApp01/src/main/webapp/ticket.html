@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Train Ticket Booking</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        background: white;
+        width: 400px;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 25px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #444;
+    }
+
+    select, input[type="date"] {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 18px;
+        border: 1px solid #ccc;
+        border-radius: 7px;
+        font-size: 15px;
+        outline: none;
+    }
+
+    select:focus, input[type="date"]:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 5px rgba(102,126,234,0.5);
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        padding: 13px;
+        background: #667eea;
+        color: white;
+        border: none;
+        border-radius: 7px;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background: #4b5ecb;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚆 Train Ticket</h1>
+
+    <form action="show" method="get">
+
+        <label>From:</label>
+        <select name="from" required>
+            <option value="">Select Source</option>
+            <option>Pune</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Nagpur</option>
+        </select>
+
+        <label>To:</label>
+        <select name="to" required>
+            <option value="">Select Destination</option>
+            <option>Pune</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Nagpur</option>
+        </select>
+
+        <label>Date:</label>
+        <input type="date" name="date" required>
+
+        <label>Birth / Berth Class:</label>
+        <select name="birth" required>
+            <option value="">Select Class</option>
+            <option>General</option>
+            <option>Sleeper</option>
+            <option>2-AC</option>
+            <option>3-AC</option>
+        </select>
+
+        <input type="submit" name="ok">
+
+    </form>
+
+</div>
+
+</body>
+</html>
