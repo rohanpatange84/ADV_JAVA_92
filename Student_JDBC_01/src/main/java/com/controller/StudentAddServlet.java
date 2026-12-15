@@ -49,7 +49,7 @@ public class StudentAddServlet extends HttpServlet {
 		out.print("<h1>"+marks+"</h1>");
 		
 		
-		Student s1 = new Student(name1,marks1);
+		Student s1 = new Student(id1,name1,marks1);
 		
 		StudentDAO dao = new StudentDAO();
 		  
