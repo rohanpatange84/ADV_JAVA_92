@@ -2,22 +2,27 @@ package com.dao;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.util.ArrayList;
+import java.util.List;
 
 import com.model.Student;
 import com.utility.DBUtility;
 
 public class StudentDAO {
 
-	public static void addStudent(Student s1) {
+	public static int addStudent(Student s1) {
+
+		int rowCount = 0;
 
 		String quary = "INSERT INTO student(id,name,marks)VALUES(?,?,?)";
 		try (Connection con = DBUtility.getDBConnection(); PreparedStatement ps = con.prepareStatement(quary)) {
-			
+
 			ps.setInt(1, s1.getId());
 			ps.setString(2, s1.getName());
 			ps.setDouble(3, s1.getMarks());
 
-			int rowCount = ps.executeUpdate();
+			rowCount = ps.executeUpdate();
 
 			if (rowCount > 0) {
 				System.out.println("Data add SUCESS..");
@@ -26,17 +31,18 @@ public class StudentDAO {
 		} catch (Exception e) {
 			System.out.println("While adding.." + e);
 		}
+		return rowCount;
 
 	}
 
-	public static void deletStudent(int id) {
-
+	public static int deletStudent(int id) {
+		int rowCount = 0;
 		String quary = "DELETE FROM student WHERE id=?";
 		try (Connection con = DBUtility.getDBConnection(); PreparedStatement ps = con.prepareStatement(quary)) {
 
 			ps.setInt(1, id);
 
-			int rowCount = ps.executeUpdate();
+			rowCount = ps.executeUpdate();
 
 			if (rowCount > 0) {
 				System.out.println("Data delet SUCESS..");
@@ -45,18 +51,19 @@ public class StudentDAO {
 		} catch (Exception e) {
 			System.out.println("While deleting.." + e);
 		}
+		return rowCount;
 	}
-	
-	public static void updateStudent(Student s1) {
 
+	public static int updateStudent(Student s1) {
+		int rowCount = 0;
 		String quary = "UPDATE STUDENT SET name=? , marks=?  WHERE id=?";
 		try (Connection con = DBUtility.getDBConnection(); PreparedStatement ps = con.prepareStatement(quary)) {
-			
+
 			ps.setString(1, s1.getName());
 			ps.setDouble(2, s1.getMarks());
-			ps.setInt(3,s1.getId());
+			ps.setInt(3, s1.getId());
 
-			int rowCount = ps.executeUpdate();
+			rowCount = ps.executeUpdate();
 
 			if (rowCount > 0) {
 				System.out.println("Data update SUCESS..");
@@ -65,6 +72,30 @@ public class StudentDAO {
 		} catch (Exception e) {
 			System.out.println("While updating.." + e);
 		}
+
+		return rowCount;
+	}
+
+	public static List<Student> readStudent() {
+		List<Student> list = new ArrayList<>();
+
+		String quary = "SELECT * FROM student";
+		try (Connection con = DBUtility.getDBConnection();
+				PreparedStatement ps = con.prepareStatement(quary);
+				ResultSet rs = ps.executeQuery()) {
+
+			Student s1 = new Student();
+			while (rs.next()) {
+				s1 = new Student(rs.getInt("id"), rs.getString("name"), rs.getDouble("marks"));
+				list.add(s1);
+
+			}
+
+		} catch (Exception e) {
+			System.out.println("While updating.." + e);
+		}
+
+		return list;
 	}
 
 }

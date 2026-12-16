@@ -18,43 +18,46 @@ import com.model.Student;
 @WebServlet("/update")
 public class StudentUpdateServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-       
-    /**
-     * @see HttpServlet#HttpServlet()
-     */
-    public StudentUpdateServlet() {
-        super();
-        // TODO Auto-generated constructor stub
-    }
 
 	/**
-	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
+	 * @see HttpServlet#HttpServlet()
+	 */
+	public StudentUpdateServlet() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+
+	/**
+	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse
+	 *      response)
 	 */
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-		
+
 		resp.setContentType("text/html");
-		
+
 		PrintWriter out = resp.getWriter();
-		
+
 		String id = req.getParameter("id");
 		String name = req.getParameter("name");
 		String marks = req.getParameter("marks");
-		
-		int id1=Integer.parseInt(id);
-		String name1 =name;
-		double marks1=Double.parseDouble(marks);
-		
-		out.print("<h1>"+id+"</h1>");
-		out.print("<h1>"+name+"</h1>");
-		out.print("<h1>"+marks+"</h1>");
-		
-		
-		Student s1 = new Student(id1,name1,marks1);
-		
+
+		int id1 = Integer.parseInt(id);
+		String name1 = name;
+		double marks1 = Double.parseDouble(marks);
+
+		Student s1 = new Student(id1, name1, marks1);
+
 		StudentDAO dao = new StudentDAO();
-		
-		dao.updateStudent(s1);
-		
+
+		int res = dao.updateStudent(s1);
+
+		if (res > 0) {
+			out.print("<h1>SUCESS...</h1>");
+
+		} else {
+			out.print("<h1>FAIL...</h1>");
+		}
+
 	}
 
 }

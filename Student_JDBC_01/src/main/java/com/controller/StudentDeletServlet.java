@@ -17,33 +17,39 @@ import com.dao.StudentDAO;
 @WebServlet("/delet")
 public class StudentDeletServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-       
-    /**
-     * @see HttpServlet#HttpServlet()
-     */
-    public StudentDeletServlet() {
-        super();
-        // TODO Auto-generated constructor stub
-    }
 
 	/**
-	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
+	 * @see HttpServlet#HttpServlet()
+	 */
+	public StudentDeletServlet() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+
+	/**
+	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse
+	 *      response)
 	 */
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-		
+
 		resp.setContentType("text/html");
-		
+
 		PrintWriter out = resp.getWriter();
-		
+
 		String id = req.getParameter("id");
-		
-		int id1=Integer.parseInt(id);
-		
-		out.print("<h1>"+id+"</h1>");
-		
+
+		int id1 = Integer.parseInt(id);
+
 		StudentDAO dao = new StudentDAO();
-		  
-		dao.deletStudent(id1);
+
+		int res = dao.deletStudent(id1);
+
+		if (res > 0) {
+			out.print("<h1>SUCESS...</h1>");
+
+		} else {
+			out.print("<h1>FAIL...</h1>");
+		}
 	}
 
 }
