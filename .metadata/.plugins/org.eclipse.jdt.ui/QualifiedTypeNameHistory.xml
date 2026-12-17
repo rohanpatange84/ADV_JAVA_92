@@ -3,4 +3,5 @@
     <fullyQualifiedTypeName name="com.utility.DBUtility"/>
     <fullyQualifiedTypeName name="java.sql.Connection"/>
     <fullyQualifiedTypeName name="com.dao.StudentDAO"/>
+    <fullyQualifiedTypeName name="com.dao.StudentDAOFactory"/>
 </qualifiedTypeNameHistroy>

@@ -39,11 +39,6 @@ public class App {
 			System.out.println("Enter 2  Deleting Data");
 			System.out.println("Enter 3  updating Data");
 			System.out.println("Enter 4  Reading Data");
-			System.out.println("Enter 5  Find student by id");
-			System.out.println("Enter 6  Find all Name");
-			System.out.println("Enter 7  Find all Id and Name");
-			System.out.println("Enter 8  Find all Id and Mark");
-			System.out.println("Enter 9  Adding All Student");
 			System.out.println("Enter 10  Exit!");
 
 			n = sc.nextInt();
@@ -76,34 +71,12 @@ public class App {
 				String name3 = sc.nextLine();
 				System.out.println("Enter Mark:");
 				double mark3 = sc.nextDouble();
-				dao.updateStudent(id3, name3, mark3);
+				s1 = new Student(id3, name3, mark3);
+				dao.updateStudent(s1);
 				break;
 
 			case 4:
 				dao.readStudent();
-				break;
-
-			case 5:
-				System.out.println("Enter id:");
-				int id5 = sc.nextInt();
-				Student s22 = dao.findStudentById(id5);
-				System.out.println(s22);
-				break;
-
-			case 6:
-				dao.findAllNames();
-				break;
-
-			case 7:
-				dao.findIdAndName();
-				break;
-
-			case 8:
-				dao.findIdAndMark();
-				break;
-				
-			case 9:
-				dao.addAllStudent(list);
 				break;
 
 			case 10:

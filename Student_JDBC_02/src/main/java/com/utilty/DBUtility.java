@@ -6,16 +6,15 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 import java.util.Properties;
 
-public class DBUtility {
-	private String url;
-	private String driverClass;
-	private String username;
-	private String password;
+public class DBUtility{
+	private static String url;
+	private static String driverClass;
+	private static String username;
+	private static String password;
 
-	@SuppressWarnings("unused")
-	private DBUtility() {
-
-		try (FileInputStream fileInputStream = new FileInputStream("db.properties")) {
+	
+	static {
+		try (FileInputStream fileInputStream = new FileInputStream("D:\\ASSINGMENT\\ADV-JAVA-92\\Student_JDBC_02\\db.properties")) {
 
 			if (fileInputStream == null) {
 				System.err.println("FILE NOT FOUND  " + "db.properties");
@@ -37,10 +36,10 @@ public class DBUtility {
 
 	public static Connection getDBConnection() {
 		Connection con = null;
-		DBUtility instance = new DBUtility();
+
 		try {
-			Class.forName(instance.driverClass);
-			con = DriverManager.getConnection(instance.url, instance.username, instance.password);
+			Class.forName(driverClass);
+			con = DriverManager.getConnection(url, username, password);
 
 		} catch (ClassNotFoundException | SQLException e) {
 			System.out.println("--->" + e);
