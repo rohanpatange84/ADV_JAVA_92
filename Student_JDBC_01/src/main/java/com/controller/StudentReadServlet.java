@@ -30,21 +30,30 @@ public class StudentReadServlet extends HttpServlet {
 		StudentDAO dao = new StudentDAO();
 
 		List<Student> list = dao.readStudent();
-		Student s1 = new Student();
-
-		String str1 = String.format("%-5s %-10s %-5s", "ID", "NAME", "MARKS");
-		out.print("<h1>"+str1+"</h1>");
-		out.print("<h1>---------------------------</h1>");
 		
-		for (int i = 0; i < list.size(); i++) {
-			
-			s1 = list.get(i);
-			
-			String str = String.format("%-5d %-10s %-5f", s1.getId(), s1.getName(), s1.getMarks());
-			out.print("<h1>"+str+"</h1>");
+		
+		out.print("<head>");
+		out.print("<link rel='stylesheet' href='./css/table.css'>");
+		out.print("</head>");
+		
+		out.print("<table>");
+		out.print("<tr>");
+		out.print("<th>" + "ID" + "</th>");
+		out.print("<th>" + "NAME" + "</th>");
+		out.print("<th>" + "MARKS" + "</th>");
+		out.print("</tr>");
 
+		for (Student student : list) {
+			out.print("<tr>");
+			out.print("<td>" + student.getId() + "</td>");
+			out.print("<td>" + student.getName() + "</td>");
+			out.print("<td>" + student.getMarks() + "</td>");
 
+			out.print("</tr>");
 		}
+
+		out.print("</table>");
+		
 		
 
 	}
