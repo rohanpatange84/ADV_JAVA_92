@@ -12,7 +12,9 @@ public class DBUtility{
 	private static String username;
 	private static String password;
 
-	
+	// in dynamic tomcat project give all the path or location of db.properties D:\\ASSINGMENT\\ADV-JAVA-92\\Student_JDBC_02\\db.properties
+	// use this -> "D:\\ASSINGMENT\\ADV-JAVA-92\\Student_JDBC_02\\db.properties"
+	// instest of this -> "db.properties"
 	static {
 		try (FileInputStream fileInputStream = new FileInputStream("D:\\ASSINGMENT\\ADV-JAVA-92\\Student_JDBC_02\\db.properties")) {
 
