@@ -48,10 +48,10 @@ public class StudentAddServlet extends HttpServlet {
 
 		String id = req.getParameter("id");
 		String name = req.getParameter("name");
-		String marks = req.getParameter("marks");
+		String marks = req.getParameter("marks").trim();
 
-		int id1 = Integer.parseInt(req.getParameter("id"));
-		String name1 = name;
+		int id1 = Integer.parseInt(req.getParameter("id").trim());
+		String name1 = name.trim();
 		double marks1 = Double.parseDouble(marks);
 
 		Student s1 = new Student(id1, name1, marks1);

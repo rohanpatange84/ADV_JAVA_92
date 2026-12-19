@@ -97,5 +97,32 @@ public class StudentDAO {
 
 		return list;
 	}
+	
+	public static Student getStudentById(int id) {
+		Student s1 = null;
+		String query = "select id,name,marks from student where id=?;";
+		try (Connection con = DBUtility.getDBConnection(); PreparedStatement ps = con.prepareStatement(query);) {
+
+			ps.setInt(1, id);
+			ResultSet rs = ps.executeQuery();
+
+			if (rs.next()) {
+				s1 = new Student(rs.getInt(1), rs.getString(2), rs.getDouble(3));
+
+			}
+
+		} catch (Exception e) {
+			System.out.println("While finding student by id--->" + e);
+		}
+
+		if (s1 == null) {
+			System.out.println("Student not found with id " + id);
+		}
+
+		return s1;
+		
+		
+		
+	}
 
 }

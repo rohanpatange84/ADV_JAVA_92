@@ -49,6 +49,8 @@ public class StudentReadServlet extends HttpServlet {
 		out.print("<th>" + "ID" + "</th>");
 		out.print("<th>" + "NAME" + "</th>");
 		out.print("<th>" + "MARKS" + "</th>");
+		out.print("<th>" + "DELETE" + "</th>");
+		out.print("<th>" + "UPDATE" + "</th>");
 		out.print("</tr>");
 
 		for (Student student : list) {
@@ -56,7 +58,15 @@ public class StudentReadServlet extends HttpServlet {
 			out.print("<td>" + student.getId() + "</td>");
 			out.print("<td>" + student.getName() + "</td>");
 			out.print("<td>" + student.getMarks() + "</td>");
+			
+			out.print("<td>");
+			out.print("<a href='delet?id=" + student.getId() + "' >" + "DELETE" + "</a>");
+			out.print("</td>");
 
+			out.print("<td>");
+			out.print("<a href='updatefrom?id=" + student.getId() + "' >" + "UPDATE" + "</a>");
+			out.print("</td>");
+			
 			out.print("</tr>");
 		}
 
