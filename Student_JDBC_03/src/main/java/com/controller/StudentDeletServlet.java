@@ -3,6 +3,7 @@ package com.controller;
 import java.io.IOException;
 import java.io.PrintWriter;
 
+import javax.servlet.RequestDispatcher;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -54,6 +55,8 @@ public class StudentDeletServlet extends HttpServlet {
 
 		if (res > 0) {
 			out.print("<h1>SUCESS...</h1>");
+			RequestDispatcher rd = req.getRequestDispatcher("/read");
+			rd.forward(req, resp);
 
 		} else {
 			out.print("<h1>FAIL...</h1>");

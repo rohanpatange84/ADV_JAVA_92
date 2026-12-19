@@ -61,6 +61,7 @@ public class StudentAddServlet extends HttpServlet {
 		if (res > 0) {
 			out.print("<h1>SUCESS...</h1>");
 			RequestDispatcher rd = req.getRequestDispatcher("/read");
+			rd.forward(req, resp);
 
 		} else {
 			out.print("<h1>FAIL...</h1>");
