@@ -52,23 +52,26 @@ public class StudentUpdateFrom extends HttpServlet {
 //		
 		int id = Integer.parseInt(request.getParameter("id"));
 
-	
-
 		Student student = dao.getStudentById(id);
 
 		System.out.println(student);
-
-		out.print("<h1> STUDENT UPDATE FORM </h1>");
+		
+		out.print("<head>");
+		out.print("<link rel='stylesheet' href='./css/form.css'>");
+		out.print("</head>");
+		
+		
+		out.print("<h1> Update Student </h1>");
 		out.print("<br>");
 		out.print("<form action='update' method='get'>");
 		out.print(" <label for='studentId'>Student ID:</label>");
-		out.print("<input type='text' name='id' value=" + student.getId() + " readonly >");
+		out.print("<input type='text' name='id' value='" + student.getId() + "' readonly >");
 		out.print("<br>");
 		out.print(" <label for='studentName'>Student Name:</label>");
 		out.print("<input type='text' name='name' value='" + student.getName() + "'>");
 		out.print("<br>");
 		out.print(" <label for='studentMarks'>Student Marks:</label>");
-		out.print("<input type='text' name='marks' value=" + student.getMarks() + ">");
+		out.print("<input type='text' name='marks' value='" + student.getMarks() + "'>");
 		out.print("<br>");
 		out.print("<input type='submit' value='UPDATE'>");
 		out.print("</form>");
