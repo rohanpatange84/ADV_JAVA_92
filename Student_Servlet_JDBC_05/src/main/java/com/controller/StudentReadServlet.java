@@ -73,6 +73,8 @@ public class StudentReadServlet extends HttpServlet {
 		out.print("</table>");
 		
 		
+		
+		
 
 	}
 
