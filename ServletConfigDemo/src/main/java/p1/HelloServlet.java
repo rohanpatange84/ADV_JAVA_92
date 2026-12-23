@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.io.PrintWriter;
 
 import javax.servlet.ServletConfig;
+import javax.servlet.ServletContext;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -37,6 +38,12 @@ public class HelloServlet extends HttpServlet {
 		ServletConfig config = getServletConfig();
 		out.print("<h1>");
 		out.print(config.getInitParameter("driver"));
+		out.print("</h1>");
+
+		ServletContext context = getServletContext();
+
+		out.print("<h1>");
+		out.print(context.getInitParameter("admin"));
 		out.print("</h1>");
 	}
 
