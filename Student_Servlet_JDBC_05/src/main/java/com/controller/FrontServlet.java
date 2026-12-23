@@ -45,6 +45,12 @@ public class FrontServlet extends HttpServlet {
 		// extract exact pattern
 		// based on pattern will code
 		
+		response.setContentType("text/html");
+		PrintWriter out = response.getWriter();
+		
+		String ss = request.getParameter("action");
+		System.out.println(ss);
+		
 		System.out.println("In doGet");
 
 		StringBuffer sb = request.getRequestURL();
@@ -56,7 +62,7 @@ public class FrontServlet extends HttpServlet {
 		String str = "http://localhost:8080/Student_Servlet_JDBC_05";
 		String endPoint = sb.substring(str.length());
 		System.out.println("endPoints-->" + endPoint);
-		if ("/read".equals("/read") && request.getMethod().equals("GET")) {
+		if (ss.equals("/read") && request.getMethod().equals("GET")) {
 			System.out.println("Im in DO GET");
 			// response.sendRedirect("/studentapp-05/read");
 			response.sendRedirect(request.getContextPath() + "/read");
