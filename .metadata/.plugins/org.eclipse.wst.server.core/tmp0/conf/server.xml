@@ -162,7 +162,7 @@
              Note: The pattern used is equivalent to using pattern="common" -->
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs" pattern="%h %l %u %t &quot;%r&quot; %s %b" prefix="localhost_access_log" suffix=".txt"/>
 
-      <Context docBase="D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\ROOT" path="" reloadable="false"/><Context docBase="D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\URL_Rewriting" path="/URL_Rewriting" reloadable="true" source="org.eclipse.jst.jee.server:URL_Rewriting"/></Host>
+      <Context docBase="D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\ROOT" path="" reloadable="false"/><Context docBase="D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\URL_Rewriting" path="/URL_Rewriting" reloadable="true" source="org.eclipse.jst.jee.server:URL_Rewriting"/><Context docBase="D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\Student_Servlet_JDBC_05" path="/Student_Servlet_JDBC_05" reloadable="true" source="org.eclipse.jst.jee.server:Student_Servlet_JDBC_05"/><Context docBase="D:\ASSINGMENT\ADV-JAVA-92\.metadata\.plugins\org.eclipse.wst.server.core\tmp0\wtpwebapps\HtppSession_01" path="/HtppSession_01" reloadable="true" source="org.eclipse.jst.jee.server:HtppSession_01"/></Host>
     </Engine>
   </Service>
 </Server>
