@@ -1,5 +1,5 @@
-2026/12/24-16:22:01.989 554c Recovering log #73
-2026/12/24-16:22:01.989 554c Level-0 table #75: started
-2026/12/24-16:22:01.989 554c Level-0 table #75: 0 bytes OK
-2026/12/24-16:22:01.995 554c Delete type=0 #73
-2026/12/24-16:22:01.995 554c Delete type=3 #71
+2026/12/25-08:11:07.352 3ce0 Recovering log #97
+2026/12/25-08:11:07.352 3ce0 Level-0 table #99: started
+2026/12/25-08:11:07.352 3ce0 Level-0 table #99: 0 bytes OK
+2026/12/25-08:11:07.358 3ce0 Delete type=0 #97
+2026/12/25-08:11:07.358 3ce0 Delete type=3 #95
