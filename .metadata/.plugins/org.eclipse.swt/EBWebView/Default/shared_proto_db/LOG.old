@@ -1,5 +1,5 @@
-2026/12/26-16:39:38.516 3bec Recovering log #259
-2026/12/26-16:39:38.517 3bec Level-0 table #261: started
-2026/12/26-16:39:38.517 3bec Level-0 table #261: 0 bytes OK
-2026/12/26-16:39:38.522 3bec Delete type=0 #259
-2026/12/26-16:39:38.522 3bec Delete type=3 #257
+2026/12/27-11:33:53.486 6e8 Recovering log #328
+2026/12/27-11:33:53.486 6e8 Level-0 table #330: started
+2026/12/27-11:33:53.486 6e8 Level-0 table #330: 0 bytes OK
+2026/12/27-11:33:53.493 6e8 Delete type=0 #328
+2026/12/27-11:33:53.493 6e8 Delete type=3 #326

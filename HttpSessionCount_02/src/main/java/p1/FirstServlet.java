@@ -27,8 +27,6 @@ public class FirstServlet extends HttpServlet {
 
 		HttpSession session = request.getSession();
 
-		
-
 		if (session.getAttribute("cnt") != null) {
 			session.setAttribute("cnt", (Integer) session.getAttribute("cnt") + 1);
 		} else {
@@ -36,8 +34,8 @@ public class FirstServlet extends HttpServlet {
 		}
 
 		out.print("<h1>" + session.getAttribute("cnt") + "</h1>");
-		
-		out.print("<a href='first'>"+"REFRESH"+"</a>");
+
+		out.print("<a href='first'>" + "REFRESH" + "</a>");
 
 	}
 

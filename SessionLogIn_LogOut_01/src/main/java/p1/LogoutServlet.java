@@ -31,7 +31,7 @@ public class LogoutServlet extends HttpServlet {
 		out.print("<h1>");
 		out.print("<a href='index.html'>" + "LOGIN &nbsp&nbsp&nbsp" + "</a>");
 		out.print("<a href='profile'>" + "PROFILE &nbsp&nbsp&nbsp" + "</a>");
-		out.print("<a href='logout'>" + "LOGOUT  &nbsp&nbsp&nbsp" + "</a>");
+		out.print("<a href='logout'>" + "LOGOUT &nbsp&nbsp&nbsp" + "</a>");
 		out.print("</h1>");
 		
 		
