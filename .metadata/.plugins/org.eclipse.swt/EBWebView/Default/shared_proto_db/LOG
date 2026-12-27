@@ -1,5 +1,5 @@
-2026/12/27-11:47:02.749 38c4 Recovering log #331
-2026/12/27-11:47:02.749 38c4 Level-0 table #333: started
-2026/12/27-11:47:02.750 38c4 Level-0 table #333: 0 bytes OK
-2026/12/27-11:47:02.755 38c4 Delete type=0 #331
-2026/12/27-11:47:02.755 38c4 Delete type=3 #329
+2026/12/27-14:50:23.651 4cb4 Recovering log #397
+2026/12/27-14:50:23.651 4cb4 Level-0 table #399: started
+2026/12/27-14:50:23.651 4cb4 Level-0 table #399: 0 bytes OK
+2026/12/27-14:50:23.656 4cb4 Delete type=0 #397
+2026/12/27-14:50:23.656 4cb4 Delete type=3 #395
