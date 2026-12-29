@@ -25,9 +25,6 @@ public class LoginServlet extends HttpServlet {
 		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
 		
-		out.print("<h1>");
-		out.print("<a href='login'>" + "LOGIN &nbsp&nbsp&nbsp" + "</a>");
-		
 		out.print("</h1>");
 		
 		out.print("<h1>" + "Enter username and password" +""+ " </h1>");

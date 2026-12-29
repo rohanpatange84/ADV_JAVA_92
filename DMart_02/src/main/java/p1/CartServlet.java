@@ -37,7 +37,7 @@ public class CartServlet extends HttpServlet {
 
 		out.print("<h1>" + "WELCOME To Cart" +""+ " </h1>");
 		
-		if (session.getAttribute("user").equals("Rohan") && session.getAttribute("pass").equals("7666")) {
+		if (session.getAttribute("user").equals(name) && session.getAttribute("pass").equals(pass)) {
 
 			ArrayList<String> item = (ArrayList<String>) session.getAttribute("product");
 			

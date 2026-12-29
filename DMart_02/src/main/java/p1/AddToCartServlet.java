@@ -13,11 +13,11 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-@WebServlet("/profile")
-public class ProfileServlet extends HttpServlet {
+@WebServlet("/add")
+public class AddToCartServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 
-	public ProfileServlet() {
+	public AddToCartServlet() {
 		super();
 
 	}
@@ -53,11 +53,13 @@ public class ProfileServlet extends HttpServlet {
 			item.add(it5);
 		}
 		
-
+		session.setAttribute("product", item);
 		
 		out.print("<h1>");
 		out.print("<h1>" + "Add sucess" + "</h1>");
 		out.print("<a href='login'>" + "LOGIN &nbsp&nbsp&nbsp" + "</a>");
+		
+		
 		
 		out.print("</h1>");
 		
