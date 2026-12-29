@@ -26,6 +26,15 @@ public class FirstServlet extends HttpServlet {
 		response.setContentType("text/html");
 
 		PrintWriter out = response.getWriter();
+		ServletContext context = getServletContext();
+		
+		String user="Rohan";
+		String password="7666";
+		
+		
+		
+		context.setAttribute("user", user);
+		context.setAttribute("password", password);
 
 		ArrayList<String> item = new ArrayList<>();
 
@@ -47,13 +56,27 @@ public class FirstServlet extends HttpServlet {
 
 		}
 
-		ServletContext context = getServletContext();
+		
 
 		context.setAttribute("product", item);
 
 		out.print("<h1>");
 		out.print("<a href='second'>" + "NEXT" + "</a>");
 		out.print("</h1>");
+		
+		if(user.equals("Rohan") && password.equals("7666")) {
+			
+			out.print("<form action=\"second\" method=\"get\">\r\n"
+					+ "\r\n"
+					+ "		Name : <input type=\"text\" name=\"name\"> <br> \r\n"
+					+ "		\r\n"
+					+ "		Password : <input type=\"tel\" name=\"password\"> <br>\r\n"
+					+ "		\r\n"
+					+ "					<input type=\"submit\" value=\"OK\">\r\n"
+					+ "\r\n"
+					+ "	</form>");
+			
+		}
 
 	}
 
