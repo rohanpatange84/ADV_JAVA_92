@@ -27,58 +27,47 @@ public class ProfileServlet extends HttpServlet {
 
 		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
+		ServletContext session = request.getServletContext();
+		
+		ArrayList<String> item = (ArrayList<String>) session.getAttribute("product");
 		
 		String it1 = request.getParameter("vehicle1");
 		String it2 = request.getParameter("vehicle2");
 		String it3 = request.getParameter("vehicle3");
 		String it4 = request.getParameter("vehicle4");
 		String it5 = request.getParameter("vehicle5");
-
-		// head
-		out.print("<h1>");
-		out.print("<a href='index.html'>" + "LOGIN &nbsp&nbsp&nbsp" + "</a>");
-		out.print("<a href='profile'>" + "PROFILE &nbsp&nbsp&nbsp" + "</a>");
-		out.print("</h1>");
-
-		ServletContext session = request.getServletContext();
-		 
-		if(session != null) {
-			out.print("<h1>"+"WELCOME TO PROFILE " +(String)session.getAttribute("user")+" </h1>");
-			
-			ArrayList<String> item =  (ArrayList<String>) session.getAttribute("product");
-			
-			
-			
-			if(it1!=null){
-				item.add(it1);
-			}
-			if(it2!=null){
-				item.add(it2);
-			}
-			if(it3!=null){
-				item.add(it3);
-			}
-			if(it4!=null){
-				item.add(it4);
-			}
-			if(it5!=null){
-				item.add(it5);
-			}
-			
-			
-			for(int i=0;i<item.size();i++) {
-				out.print("<h1>"+item.get(i)+"</h1>");
-			}
-			
-			
-			
-			
-			
-		}else {
-			out.print("<h1>"+"Session Expire TimeOut "+"</h1> <br>");
-			out.print("<h1>"+"Please Relogin Again !!! "+"</h1> <br>");
-			request.getRequestDispatcher("index.html").include(request, response);
+		
+		if(it1!=null){
+			item.add(it1);
 		}
+		if(it2!=null){
+			item.add(it2);
+		}
+		if(it3!=null){
+			item.add(it3);
+		}
+		if(it4!=null){
+			item.add(it4);
+		}
+		if(it5!=null){
+			item.add(it5);
+		}
+		
+
+		
+		out.print("<h1>");
+		out.print("<h1>" + "Add sucess" + "</h1>");
+		out.print("<a href='login'>" + "LOGIN &nbsp&nbsp&nbsp" + "</a>");
+		
+		out.print("</h1>");
+		
+		
+		
+		
+		
+		
+
+		
 
 	}
 
