@@ -17,7 +17,7 @@
 
 	<h1>
 		<%=id + name + marks%>
-		<%= config.getInitParameter("user") %>
+		
 	</h1>
 	
 	
