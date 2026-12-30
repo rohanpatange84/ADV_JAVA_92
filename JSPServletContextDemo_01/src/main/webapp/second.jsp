@@ -22,10 +22,7 @@
 
 
 
-	<h1>
-		<a href="first">FIRST_JSP_PAGE</a>
-	</h1>
-
+	
 
 
 </body>
