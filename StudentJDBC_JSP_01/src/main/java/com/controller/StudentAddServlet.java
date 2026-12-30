@@ -2,6 +2,8 @@ package com.controller;
 
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.sql.Date;
+import java.time.LocalDate;
 
 import javax.servlet.RequestDispatcher;
 import javax.servlet.ServletException;
@@ -45,16 +47,15 @@ public class StudentAddServlet extends HttpServlet {
 		resp.setContentType("text/html");
 
 		PrintWriter out = resp.getWriter();
+		
+		int id = Integer.parseInt(req.getParameter("id").trim());
+		String name = req.getParameter("name").trim();
+		double marks = Double.parseDouble(req.getParameter("marks"));
+		LocalDate date = LocalDate.parse(req.getParameter("date").trim());
+		
+		
 
-		String id = req.getParameter("id");
-		String name = req.getParameter("name");
-		String marks = req.getParameter("marks").trim();
-
-		int id1 = Integer.parseInt(req.getParameter("id").trim());
-		String name1 = name.trim();
-		double marks1 = Double.parseDouble(marks);
-
-		Student s1 = new Student(id1, name1, marks1);
+		Student s1 = new Student(id, name, marks,date);
 
 		int res = dao.addStudent(s1);
 

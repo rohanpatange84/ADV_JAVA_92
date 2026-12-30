@@ -45,13 +45,9 @@ public class StudentDeletServlet extends HttpServlet {
 
 		PrintWriter out = resp.getWriter();
 
-		String id = req.getParameter("id");
+		int id = Integer.parseInt(req.getParameter("id"));
 
-		int id1 = Integer.parseInt(id);
-
-		
-
-		int res = dao.deletStudent(id1);
+		int res = dao.deletStudent(id);
 
 		if (res > 0) {
 			out.print("<h1>SUCESS...</h1>");

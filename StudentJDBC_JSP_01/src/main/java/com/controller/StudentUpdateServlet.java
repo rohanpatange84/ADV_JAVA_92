@@ -2,6 +2,7 @@ package com.controller;
 
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.time.LocalDate;
 
 import javax.servlet.RequestDispatcher;
 import javax.servlet.ServletException;
@@ -39,8 +40,9 @@ public class StudentUpdateServlet extends HttpServlet {
 		int id = Integer.parseInt(req.getParameter("id"));
 		String name = req.getParameter("name");
 		double marks = Double.parseDouble(req.getParameter("marks"));
+		LocalDate date = LocalDate.parse(req.getParameter("date").trim());
 
-		Student s1 = new Student(id, name, marks);
+		Student s1 = new Student(id, name, marks,date);
 
 		int res = dao.updateStudent(s1);
 

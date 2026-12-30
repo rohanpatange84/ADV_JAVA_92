@@ -1,5 +1,5 @@
-2026/12/30-19:40:54.150 7abc Recovering log #433
-2026/12/30-19:40:54.150 7abc Level-0 table #435: started
-2026/12/30-19:40:54.151 7abc Level-0 table #435: 0 bytes OK
-2026/12/30-19:40:54.164 7abc Delete type=0 #433
-2026/12/30-19:40:54.164 7abc Delete type=3 #431
+2026/12/30-23:11:56.906 1270 Recovering log #439
+2026/12/30-23:11:56.906 1270 Level-0 table #441: started
+2026/12/30-23:11:56.906 1270 Level-0 table #441: 0 bytes OK
+2026/12/30-23:11:56.916 1270 Delete type=0 #439
+2026/12/30-23:11:56.917 1270 Delete type=3 #437

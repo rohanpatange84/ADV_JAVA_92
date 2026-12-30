@@ -20,6 +20,7 @@
 			<th>ID</th>
 			<th>NAME</th>
 			<th>MARKS</th>
+			<th>REG. DATE</th>
 			<th>DELET</th>
 			<th>UPDATE</th>
 		</tr>
@@ -31,6 +32,8 @@
 			<td><%=s.getId()%></td>
 			<td><%=s.getName()%></td>
 			<td><%=s.getMarks()%></td>
+			<td><%=s.getDate()%></td>
+			
 			<td>
 				<%
 				out.print("<a href='delet?id=" + s.getId() + "'> DELETE </a>");

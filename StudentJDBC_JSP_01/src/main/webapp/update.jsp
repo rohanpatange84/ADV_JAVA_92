@@ -27,6 +27,9 @@
 	<label for="studentMarks">Student Marks:</label>
 	<input type="text" name="marks" value=" <%=s1.getMarks() %> "><br>
 	
+	<label for="studentDate">Student Date:</label>
+	<input type="date" name="date" value=" <%=s1.getDate() %> "><br>
+	
 	<input type='submit' value='UPDATE'>
 	
 	</form>
