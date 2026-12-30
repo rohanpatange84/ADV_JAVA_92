@@ -12,9 +12,9 @@
 	int n1 = Integer.parseInt(request.getParameter("num1"));
 	int n2 = Integer.parseInt(request.getParameter("num2"));
 	%>
-	
+	<h1>
 	<%= "DIV"+ n1/n2 %>
-	
+	</h1>
 	
 
 </body>
