@@ -162,7 +162,7 @@
              Note: The pattern used is equivalent to using pattern="common" -->
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs" pattern="%h %l %u %t &quot;%r&quot; %s %b" prefix="localhost_access_log" suffix=".txt"/>
 
-      <Context docBase="Student_JSP_JDBC_01" path="/Student_JSP_JDBC_01" reloadable="true" source="org.eclipse.jst.jee.server:Student_JSP_JDBC_01"/></Host>
+      <Context docBase="JSP_ErrorImp_lementation" path="/JSP_ErrorImp_lementation" reloadable="true" source="org.eclipse.jst.jee.server:JSP_ErrorImp_lementation"/></Host>
     </Engine>
   </Service>
 </Server>
