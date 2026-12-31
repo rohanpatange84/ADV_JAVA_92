@@ -1,44 +1,33 @@
-0:11:07 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-0:11:07 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-0:11:07 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-0:11:07 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-0:11:07 Tab6 FinishNav17 ERR_ABORTED
-0:11:07 Tab6 RenderProcessGone
-0:11:07 Microsoft.UnloadController.ClearUnloadState
-0:11:07 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-0:11:07 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-0:11:07 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-0:11:07 Microsoft.UnloadController.ClearUnloadState
-0:11:07 Browser6 Close Tab6 at 0
-0:11:07 Microsoft.Shutdown.OnWindowClosing
-0:11:07 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-0:11:07 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:11:07 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-0:11:07 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-0:11:07 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-0:11:07 Widget Closed: WebView2MinimalFrame
-0:11:07 Microsoft.UnloadController.TabStripEmpty
-0:11:07 Widget Closed: WebView2MinimalFrame
-0:11:07 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:11:07 Microsoft.Shutdown.OnWindowClosing
-0:11:07 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-0:11:07 Microsoft.Browser_Removed
-0:11:07 Widget Closed: WebView2MinimalFrame
-0:27:32 Tab1 StartNav19 #typed
-0:27:32 Tab1 FinishNav19
-0:27:32 Tab1 PageLoad
-0:27:33 Tab1 StartNav20 #typed
-0:27:33 Tab1 FinishNav20
-0:27:33 Tab1 PageLoad
-0:33:12 Tab1 StartNav21 #typed
-0:33:12 Tab1 FinishNav21
-0:33:12 Tab1 PageLoad
-0:33:13 Tab1 StartNav22 #typed
-0:33:13 Tab1 FinishNav22
-0:33:13 Tab1 PageLoad
-0:35:29 Tab1 StartNav23 #typed
-0:35:29 Tab1 FinishNav23
-0:35:29 Tab1 PageLoad
-0:36:08 Tab1 StartNav24 #typed
-0:36:08 Tab1 FinishNav24
-0:36:08 Tab1 PageLoad
+0:01:54 Tab2 StartNav16 #typed
+0:01:54 Tab2 FinishNav16
+0:01:54 Tab2 PageLoad
+0:01:58 Tab2 StartNav17 #typed
+0:01:58 Tab2 FinishNav17
+0:01:58 Tab2 PageLoad
+0:02:27 Tab2 StartNav18 #typed
+0:02:27 Tab2 FinishNav18
+0:02:27 Tab2 PageLoad
+0:02:30 Tab2 StartNav19 #typed
+0:02:30 Tab2 FinishNav19
+0:02:30 Tab2 PageLoad
+0:02:46 Tab2 StartNav20 #typed
+0:02:46 Tab2 FinishNav20
+0:02:46 Tab2 PageLoad
+0:02:48 Tab2 StartNav21 #typed
+0:02:48 Tab2 FinishNav21
+0:02:48 Tab2 PageLoad
+0:04:11 Tab2 StartNav22 #typed
+0:04:11 Tab2 FinishNav22
+0:04:11 Tab2 PageLoad
+0:04:12 Tab2 StartNav23 #typed
+0:04:12 Tab2 FinishNav23
+0:04:12 Tab2 PageLoad
+0:04:13 Tab2 StartNav24 #typed
+0:04:13 Tab2 FinishNav24
+0:04:13 Tab2 PageLoad
+0:04:14 Tab2 StartNav25 #typed
+0:04:14 Tab2 FinishNav25
+0:04:14 Tab2 PageLoad
+0:04:38 Tab2 StartNav26 #typed
+0:04:38 Tab2 FinishNav26
+0:04:38 Tab2 PageLoad
