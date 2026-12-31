@@ -14,6 +14,7 @@ import com.dao.StudentDAO;
 import com.model.Student;
 
 @WebServlet("/read")
+//@WebServlet(urlPatterns = {"/","/read"})
 public class StudentReadServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private static StudentDAO dao;

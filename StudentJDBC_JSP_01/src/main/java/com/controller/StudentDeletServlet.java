@@ -37,6 +37,7 @@ public class StudentDeletServlet extends HttpServlet {
 
 		try {
 			int id = Integer.parseInt(request.getParameter("id"));
+			
 			int res = dao.deletStudent(id);
 
 			if (res > 0) {

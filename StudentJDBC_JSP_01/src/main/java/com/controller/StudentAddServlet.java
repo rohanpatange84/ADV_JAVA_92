@@ -43,6 +43,7 @@ public class StudentAddServlet extends HttpServlet {
 			String name = request.getParameter("name").trim();
 			double marks = Double.parseDouble(request.getParameter("marks"));
 			LocalDate date = LocalDate.parse(request.getParameter("date").trim());
+			
 			Student s1 = new Student(id, name, marks, date);
 
 			int res = dao.addStudent(s1);
