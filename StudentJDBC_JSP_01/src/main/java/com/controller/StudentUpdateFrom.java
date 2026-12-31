@@ -43,7 +43,7 @@ public class StudentUpdateFrom extends HttpServlet {
 	 */
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-
+		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
 
 	
@@ -51,8 +51,6 @@ public class StudentUpdateFrom extends HttpServlet {
 
 		Student student = dao.getStudentById(id);
 
-		System.out.println(student);
-		
 		request.setAttribute("stud", student);
 		
 		request.getRequestDispatcher("update.jsp").forward(request, response);

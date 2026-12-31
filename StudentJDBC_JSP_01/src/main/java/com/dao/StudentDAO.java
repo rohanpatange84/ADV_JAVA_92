@@ -15,13 +15,13 @@ public class StudentDAO {
 
 		int rowCount = 0;
 
-		String quary = "INSERT INTO studentDate(id,name,marks,registration_date)VALUES(?,?,?,?)";
+		String quary = "INSERT INTO studentDate(name,marks,registration_date)VALUES(?,?,?)";
 		try (Connection con = DBUtility.getDBConnection(); PreparedStatement ps = con.prepareStatement(quary)) {
 
-			ps.setInt(1, s1.getId());
-			ps.setString(2, s1.getName());
-			ps.setDouble(3, s1.getMarks());
-			ps.setObject(4, s1.getDate());
+			//ps.setInt(1, s1.getId());
+			ps.setString(1, s1.getName());
+			ps.setDouble(2, s1.getMarks());
+			ps.setObject(3, s1.getDate());
 
 			rowCount = ps.executeUpdate();
 

@@ -32,15 +32,15 @@ public class StudentUpdateServlet extends HttpServlet {
 	}
 
 	
-	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 
-		resp.setContentType("text/html");
-		PrintWriter out = resp.getWriter();
+		response.setContentType("text/html");
+		PrintWriter out = response.getWriter();
 
-		int id = Integer.parseInt(req.getParameter("id"));
-		String name = req.getParameter("name");
-		double marks = Double.parseDouble(req.getParameter("marks"));
-		LocalDate date = LocalDate.parse(req.getParameter("date").trim());
+		int id = Integer.parseInt(request.getParameter("id"));
+		String name = request.getParameter("name");
+		double marks = Double.parseDouble(request.getParameter("marks"));
+		LocalDate date = LocalDate.parse(request.getParameter("date").trim());
 
 		Student s1 = new Student(id, name, marks,date);
 
@@ -48,8 +48,8 @@ public class StudentUpdateServlet extends HttpServlet {
 
 		if (res > 0) {
 			out.print("<h1>SUCESS...</h1>");
-			RequestDispatcher rd = req.getRequestDispatcher("/read");
-			rd.forward(req, resp);
+			RequestDispatcher rd = request.getRequestDispatcher("/read");
+			rd.forward(request, response);
 
 		} else {
 			out.print("<h1>FAIL...</h1>");

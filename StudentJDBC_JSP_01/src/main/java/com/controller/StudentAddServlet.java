@@ -42,16 +42,16 @@ public class StudentAddServlet extends HttpServlet {
 	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse
 	 *      response)
 	 */
-	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 
-		resp.setContentType("text/html");
+		response.setContentType("text/html");
 
-		PrintWriter out = resp.getWriter();
+		PrintWriter out = response.getWriter();
 		
-		int id = Integer.parseInt(req.getParameter("id").trim());
-		String name = req.getParameter("name").trim();
-		double marks = Double.parseDouble(req.getParameter("marks"));
-		LocalDate date = LocalDate.parse(req.getParameter("date").trim());
+		int id = Integer.parseInt(request.getParameter("id").trim());
+		String name = request.getParameter("name").trim();
+		double marks = Double.parseDouble(request.getParameter("marks"));
+		LocalDate date = LocalDate.parse(request.getParameter("date").trim());
 		
 		
 
@@ -61,8 +61,8 @@ public class StudentAddServlet extends HttpServlet {
 
 		if (res > 0) {
 			out.print("<h1>SUCESS...</h1>");
-			RequestDispatcher rd = req.getRequestDispatcher("/read");
-			rd.forward(req, resp);
+			RequestDispatcher rd = request.getRequestDispatcher("/read");
+			rd.forward(request, response);
 
 		} else {
 			out.print("<h1>FAIL...</h1>");
