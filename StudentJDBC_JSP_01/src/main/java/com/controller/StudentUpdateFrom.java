@@ -13,9 +13,6 @@ import javax.servlet.http.HttpServletResponse;
 import com.dao.StudentDAO;
 import com.model.Student;
 
-/**
- * Servlet implementation class StudentUpdateFrom
- */
 @WebServlet("/updatefrom")
 public class StudentUpdateFrom extends HttpServlet {
 	private static final long serialVersionUID = 1L;
@@ -29,33 +26,31 @@ public class StudentUpdateFrom extends HttpServlet {
 
 	}
 
-	/**
-	 * @see HttpServlet#HttpServlet()
-	 */
 	public StudentUpdateFrom() {
-		super();
-		// TODO Auto-generated constructor stub
+
 	}
 
-	/**
-	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse
-	 *      response)
-	 */
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
 		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
 
-	
-		int id = Integer.parseInt(request.getParameter("id"));
+		try {
 
-		Student student = dao.getStudentById(id);
+			int id = Integer.parseInt(request.getParameter("id"));
 
-		request.setAttribute("stud", student);
-		
-		request.getRequestDispatcher("update.jsp").forward(request, response);
-		
-	
+			Student student = dao.getStudentById(id);
+
+			request.setAttribute("stud", student);
+
+			request.getRequestDispatcher("update.jsp").forward(request, response);
+
+		} catch (Exception e) {
+
+			request.setAttribute("exception", e);
+
+			request.getRequestDispatcher("error.jsp").forward(request, response);
+		}
 
 	}
 

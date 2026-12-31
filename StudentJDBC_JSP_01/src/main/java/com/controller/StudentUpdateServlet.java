@@ -26,33 +26,41 @@ public class StudentUpdateServlet extends HttpServlet {
 
 	}
 
-	
 	public StudentUpdateServlet() {
-		
+
 	}
 
-	
-	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+	protected void doGet(HttpServletRequest request, HttpServletResponse response)
+			throws ServletException, IOException {
 
 		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
 
-		int id = Integer.parseInt(request.getParameter("id"));
-		String name = request.getParameter("name");
-		double marks = Double.parseDouble(request.getParameter("marks"));
-		LocalDate date = LocalDate.parse(request.getParameter("date").trim());
+		try {
+			int id = Integer.parseInt(request.getParameter("id"));
+			String name = request.getParameter("name");
+			double marks = Double.parseDouble(request.getParameter("marks"));
+			LocalDate date = LocalDate.parse(request.getParameter("date").trim());
 
-		Student s1 = new Student(id, name, marks,date);
+			Student s1 = new Student(id, name, marks, date);
 
-		int res = dao.updateStudent(s1);
+			int res = dao.updateStudent(s1);
 
-		if (res > 0) {
-			out.print("<h1>SUCESS...</h1>");
-			RequestDispatcher rd = request.getRequestDispatcher("/read");
-			rd.forward(request, response);
+			if (res > 0) {
+				out.print("<h1>SUCESS...</h1>");
+				RequestDispatcher rd = request.getRequestDispatcher("/read");
+				rd.forward(request, response);
 
-		} else {
-			out.print("<h1>FAIL...</h1>");
+			} else {
+				out.print("<h1>FAIL...</h1>");
+			}
+
+		} catch (Exception e) {
+
+			request.setAttribute("exception", e);
+
+			request.getRequestDispatcher("error.jsp").forward(request, response);
+
 		}
 
 	}
