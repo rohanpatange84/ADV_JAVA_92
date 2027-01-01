@@ -37,7 +37,7 @@ public class ProfileServlet extends HttpServlet {
 		}else {
 			out.print("<h1>"+"Wrong password....!"+"</h11>");
 			out.print("<br>");
-			out.print("<a href='two.jsp'>"+"home"+"</a>");
+			out.print("<a href='login.jsp'>"+"home"+"</a>");
 		}
 		
 		

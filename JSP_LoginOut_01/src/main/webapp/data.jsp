@@ -19,7 +19,8 @@
 	%>
 
 	<%
-	response.sendRedirect("two.jsp");
+	
+	request.getRequestDispatcher("login.jsp").forward(request, response);
 	
 	%>
 

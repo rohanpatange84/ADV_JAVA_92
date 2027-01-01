@@ -20,23 +20,14 @@
 Email: <input type="email" name="email"><br>
 Password: <input type="password" name="password"><br>
 
-<input type="submit" value="sign up">
+<input type="submit" value="login">
 
 
 
 
-<h1>Sign up</h1>
-
-<form action="index.jsp" method="get">
-
-Name: <input type="text" name="name"><br>
-Email: <input type="email" name="email"><br>
-Password: <input type="password" name="password"><br>
-
-<input type="submit" value="sign up">
+<h1><a href="signup.jsp">Sign up</a></h1>
 
 
-</form>
 	
 	
 	

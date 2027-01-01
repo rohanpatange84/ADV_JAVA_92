@@ -14,7 +14,7 @@
 
 <h1>Sign up</h1>
 
-<form action="one.jsp" method="get">
+<form action="data.jsp" method="get">
 
 Name: <input type="text" name="name"><br>
 Email: <input type="email" name="email"><br>
@@ -24,6 +24,8 @@ Password: <input type="password" name="password"><br>
 
 
 </form>
+
+<h1><a href="login.jsp">login</a></h1>
 
 
 </body>
