@@ -13,11 +13,15 @@
 		${sessionScope.stud }
 
 		<hr>
+		
 		${sessionScope.stud.name }
 
 		<hr>
+		
 		${sessionScope.stud.marks }
+		
 	</h1>
+	
 	<hr>
 
 	<h1>${applicationScope.actor }</h1>
