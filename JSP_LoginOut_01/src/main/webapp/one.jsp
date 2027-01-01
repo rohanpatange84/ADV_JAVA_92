@@ -10,22 +10,27 @@
 
 	<%
 	String name = request.getParameter("name");
-	String email=request.getParameter("email");
-	String password=request.getParameter("password");
-	
+	String email = request.getParameter("email");
+	String password = request.getParameter("password");
+
 	application.setAttribute("name", name);
 	application.setAttribute("email", email);
 	application.setAttribute("password", password);
 	%>
+
+	<%
+	response.sendRedirect("two.jsp");
 	
-	<%request.getRequestDispatcher("two.jsp").forward(request, response);%>
-	
-	
-	
-	
-	
-	
-	
+	%>
+
+
+
+
+
+
+
+
+
 
 </body>
 </html>
