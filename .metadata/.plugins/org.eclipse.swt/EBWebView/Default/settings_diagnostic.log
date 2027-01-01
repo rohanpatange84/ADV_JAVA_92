@@ -733,3 +733,5 @@
 {"logTime": "0101/172423", "level": "INFO", "message": "Preference changed: name=profile.last_time_password_store_metrics_reported, new_value=1798824263.686492, source=unknown"}
 {"logTime": "0101/172423", "level": "INFO", "message": "Preference changed: name=edge_wallet.passwords.password_lost_report_date, new_value=\"13443297863686692\", source=unknown"}
 {"logTime": "0101/172433", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "0101/173910", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "0101/173920", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}

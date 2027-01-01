@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <title>Insert title here</title>
 </head>
-<body bgcolor="red">
+<body bgcolor="green">
 
 
 <h1>Welcome to Profile <%=application.getAttribute("name")%></h1>

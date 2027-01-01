@@ -14,7 +14,7 @@
 	
 	<h1>Log in</h1>
 
-<form action="profile" method="get">
+<form action="profile" method="post">
 
 
 Email: <input type="email" name="email"><br>

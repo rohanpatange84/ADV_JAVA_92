@@ -21,7 +21,7 @@ public class ProfileServlet extends HttpServlet {
     }
 
 
-	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		
 		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
@@ -35,9 +35,10 @@ public class ProfileServlet extends HttpServlet {
 		if(email.equals(application.getAttribute("email")) && password.equals(application.getAttribute("password"))) {
 			request.getRequestDispatcher("profile.jsp").forward(request, response);			
 		}else {
-			out.print("<h1>"+"Wrong password....!"+"</h11>");
-			out.print("<br>");
+			out.print("<h1 style='color: red;'>Wrong password....!</h1>");
+			out.print("<h1>");
 			out.print("<a href='login.jsp'>"+"home"+"</a>");
+			out.print("</h1>");
 		}
 		
 		

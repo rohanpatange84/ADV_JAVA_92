@@ -14,7 +14,7 @@
 
 <h1>Sign up</h1>
 
-<form action="data.jsp" method="get">
+<form action="data.jsp" method="post">
 
 Name: <input type="text" name="name"><br>
 Email: <input type="email" name="email"><br>
