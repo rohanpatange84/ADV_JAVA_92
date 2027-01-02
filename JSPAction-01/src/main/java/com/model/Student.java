@@ -45,4 +45,12 @@ public class Student {
 		return name.toUpperCase();
 	}
 
+	@Override
+	public String toString() {
+		return "Student [id=" + id + ", name=" + name + ", marks=" + marks + "]";
+	}
+	
+	
+	
+
 }

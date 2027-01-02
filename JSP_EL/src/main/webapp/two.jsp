@@ -10,7 +10,9 @@
 		
 		<h1>
 
-		${sessionScope.stud }
+		${sessionScope.stud }<br>
+		${sessionScope.stud2}<br>
+		${applicationScope.stud2}
 
 		<hr>
 		
